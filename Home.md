@@ -1,3 +1,3 @@
 Welcome to the chatbot wiki!
 
-<img width="1312" alt="Untitled_Workspace_-_Creately" src="https://github.com/user-attachments/assets/441133ea-d18e-4de4-98bc-00bde4e01cc5" />
+<img width="1362" alt="Untitled_Workspace_-_Creately" src="https://github.com/user-attachments/assets/fd8ed23e-d307-487b-9841-4a268725d606" />
